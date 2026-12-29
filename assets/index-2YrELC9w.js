@@ -3933,7 +3933,7 @@ void main() {
     <section class="career" id="career">
       <h2>${oe(Be.career)}</h2>
       <ol>${up.map(e=>`<li><p class="when">${oe(e.when)}</p><div><h3>${oe(e.what)}</h3><p>${oe(e.body)}</p></div></li>`).join("")}
-        <li><p class="when">${oe(Be.skillsWork)}</p><div><p>PHP (Laravel), TypeScript, React Native, React, Vue.js, Node.js (Express), Java (Spring Boot), C#, Swift, Python (IronPython), MySQL, Oracle, SQL Server, MariaDB, Gemini API, OpenSearch, Docker, AWS (EC2, S3)</p></div></li>
+        <li><p class="when">${oe(Be.skillsWork)}</p><div><p>PHP (Laravel), TypeScript, React Native, React, Vue.js, Node.js (Express), Java (Spring Boot), C#, Python (IronPython), MySQL, Oracle, SQL Server, MariaDB, Gemini API, OpenSearch, Docker, AWS (EC2, S3)</p></div></li>
         <li><p class="when">${oe(Be.skillsOwn)}</p><div><p>TypeScript, React, React Native, Swift, Flutter, Go, Rust, Python, three.js, Supabase, OpenAI / Claude API, AWS (EC2, S3)</p></div></li>
         <li><p class="when">${oe(Be.certs)}</p><div><p>${oe(pp)}</p></div></li></ol>
     </section>
